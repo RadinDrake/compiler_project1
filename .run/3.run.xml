@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="3. Run a chosen sample" type="Application" factoryName="Application">
+    <module name="Launcher" />
+    <option name="MAIN_CLASS_NAME" value="SimpleLangLauncher" />
+    <option name="PROGRAM_PARAMETERS" value="parse" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

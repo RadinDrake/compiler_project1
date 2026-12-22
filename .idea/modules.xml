@@ -1,0 +1,4 @@
+<project version="4"><component name="ProjectModuleManager"><modules>
+  <module fileurl="file://$PROJECT_DIR$/SimpleLang.iml" filepath="$PROJECT_DIR$/SimpleLang.iml" />
+  <module fileurl="file://$PROJECT_DIR$/tools/Launcher.iml" filepath="$PROJECT_DIR$/tools/Launcher.iml" />
+</modules></component></project>
